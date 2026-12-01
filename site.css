@@ -53,3 +53,14 @@ body {
   margin: 8px;
   cursor: pointer;
 }
+
+#nextCat {
+    background-color: #ffcce0;
+    color: #a64d79;
+    border: 2px solid #f4a8c7;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-size: 18px;
+    font-family: 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+}
