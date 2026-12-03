@@ -75,3 +75,20 @@ body {
     cursor: pointer;
     margin: 10px auto;
 }
+
+#clear-button {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 1000;
+}
+
+#clear {
+    width: 80px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#clear:hover {
+    transform: scale(1.1);
+}
