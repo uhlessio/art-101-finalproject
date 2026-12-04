@@ -5,7 +5,7 @@ var currentCat = 0;
 
 // Hide all the cats and show the one we are on
 function showCat() {
-    for (var i = 0; i < cats.length; i++) {
+    for (var i = 0; i < cats.length; i = i + 1) {
         cats[i].style.display = "none";
     }
 
